@@ -20,8 +20,8 @@ When a simulated drone runs out of thrust, does pausing the PID integrator help?
 
 ![Simulated response of two PID controllers to a climb command and downward force](https://raw.githubusercontent.com/kareemmoussa-source/altitude-control-lab/main/response.svg)
 
-**Glucose regulation simulation · MATLAB, Simulink**  
-I implemented the Bergman model and a PI controller with anti-windup. The recorded test missed the peak and recovery targets. I compared the saved signals with the controller settings to investigate the discrepancy.
+### [Glucose regulation simulation · MATLAB, Simulink](https://github.com/kareemmoussa-source/glucose-control-simulink)  
+I implemented the Bergman model and a PI controller with anti-windup. The recorded test missed the peak and recovery targets. With integral gain set to zero, all 72 recorded commands matched a proportional gain of 0.003, three times the value stored in the workspace.
 
 ## Java projects
 
