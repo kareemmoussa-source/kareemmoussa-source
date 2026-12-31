@@ -14,11 +14,11 @@ I worked on the search algorithm, testing and error analysis with Amr Shaarawy a
 
 ## Control systems
 
-### [Drone altitude control under thrust limits](https://github.com/kareemmoussa-source/altitude-control-lab)
+### [Drone altitude control · MATLAB, Simulink and Python](https://github.com/kareemmoussa-source/altitude-control-lab)
 
-When a simulated drone runs out of thrust, does pausing the PID integrator help? In this Python experiment, initial overshoot fell from **2.18 m to 0.57 m**. The peak error after a sustained downward force barely changed. The repository includes the model, five tests and a reproducible chart.
+For a 1 m climb, the archived Simulink traces show **1.09% overshoot** and **1.14 s settling time**. I compared nominal and negative gust responses and reviewed where the controller applies thrust limits.
 
-![Simulated response of two PID controllers to a climb command and downward force](https://raw.githubusercontent.com/kareemmoussa-source/altitude-control-lab/main/response.svg)
+[Simulink model and measured traces](https://github.com/kareemmoussa-source/altitude-control-lab/tree/main/simulink) · [Separate Python anti-windup experiment](https://github.com/kareemmoussa-source/altitude-control-lab/blob/main/altitude.py)
 
 ### [Glucose regulation simulation · MATLAB, Simulink](https://github.com/kareemmoussa-source/glucose-control-simulink)  
 I implemented the Bergman model and a PI controller with anti-windup. The recorded test missed the peak and recovery targets. With integral gain set to zero, all 72 recorded commands matched a proportional gain of 0.003, three times the value stored in the workspace.
