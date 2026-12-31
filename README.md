@@ -4,7 +4,15 @@ I study **Information Engineering at the University of Padua**. I work on embedd
 
 [LinkedIn](https://www.linkedin.com/in/kareem-ahmed-abdulhafez-mohamed-moussa-b5715a302/) · Open to internships and research collaborations in embedded systems, control and applied machine learning.
 
-## Featured experiment
+## [ESP32 automatic antenna tracker](https://github.com/kareemmoussa-source/esp32-antenna-tracker)
+
+I worked on the search algorithm, testing and error analysis with Amr Shaarawy and Mohamed Farid. Our servo-driven reflector pointed within 10° in **15 of 20 stationary trials**. In a separate moving-source demonstration, median reacquisition time was **13 seconds** across ten trials.
+
+[Firmware](https://github.com/kareemmoussa-source/esp32-antenna-tracker/tree/main/antenna_tracker) · [Trial data and analysis](https://github.com/kareemmoussa-source/esp32-antenna-tracker/tree/main/results)
+
+![Measured pointing errors for stationary and moving sources](https://raw.githubusercontent.com/kareemmoussa-source/esp32-antenna-tracker/main/results/errors.png)
+
+## Control systems
 
 ### [Drone altitude control under thrust limits](https://github.com/kareemmoussa-source/altitude-control-lab)
 
@@ -12,13 +20,8 @@ When a simulated drone runs out of thrust, does pausing the PID integrator help?
 
 ![Simulated response of two PID controllers to a climb command and downward force](https://raw.githubusercontent.com/kareemmoussa-source/altitude-control-lab/main/response.svg)
 
-## Engineering projects
-
-**Automatic antenna tracker · ESP32, C++, servo control**  
-Our team built a reflector that follows a Wi-Fi signal. I worked on search logic, testing and error analysis. In 15 of 20 stationary trials the tracker pointed within 10° of the source. Indoor reflections could pull it far off course.
-
 **Glucose regulation simulation · MATLAB, Simulink**  
-I implemented the Bergman model and a PI controller with anti-windup. I evaluated peak glucose and recovery time after simulated meals under actuator constraints.
+I implemented the Bergman model and a PI controller with anti-windup. The recorded test missed the peak and recovery targets. I compared the saved signals with the controller settings to investigate the discrepancy.
 
 ## Java projects
 
